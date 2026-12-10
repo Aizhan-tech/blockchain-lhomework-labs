@@ -1,0 +1,8 @@
+=== Part A: curve arithmetic ===
+G on curve                      : True
+2G.x                            : 0xc6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5
+n*G is the identity             : True
+(n-1)*G + G is the identity     : True
+G + G == 2*G                    : True
+double-and-add == ladder (20x)  : True
+

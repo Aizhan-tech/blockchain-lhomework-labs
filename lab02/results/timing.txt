@@ -1,0 +1,4 @@
+scalars: 300, Hamming weight 8..248
+Pearson r, double-and-add : 0.849
+Pearson r, ladder         : -0.189
+Pearson r, double-and-add, uniformly random scalars (HW 109..152): 0.203

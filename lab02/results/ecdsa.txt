@@ -1,0 +1,25 @@
+=== Part B: ECDSA ===
+private key d                   : 0xc0ffee00badc0de1234567890abcdef1122334455667788990aabbccddeeff00
+address                         : 0xa0f598084F711360A38D861F8Fb2100949170C09
+r                               : 0x62725c8a405f53c3f1343631132b180de23a377921d45c08feba41ec591b3e58
+s                               : 0x5c91a894310850930fd5e41d420b671897b8d8b2ea4ecb235ccd8372164f0dde
+verifies                        : True
+reproducible across runs        : True
+rejects a different message     : True
+low-s enforced (s <= n/2)       : True
+recovered key matches signer    : True
+(r, n-s) also verifies          : True
+
+--- nonce reuse attack ---
+r1                              : 0xbb50e2d89a4ed70663d080659fe0ad4b9bc3e06c17a227433966cb59ceee020d
+r2                              : 0xbb50e2d89a4ed70663d080659fe0ad4b9bc3e06c17a227433966cb59ceee020d
+nonce reuse: identical r        : True
+original d                      : 0xc0ffee00badc0de1234567890abcdef1122334455667788990aabbccddeeff00
+recovered d                     : 0xc0ffee00badc0de1234567890abcdef1122334455667788990aabbccddeeff00
+attack succeeded                : True
+
+--- related nonce attack (k2 = k1 + 1) ---
+r values differ                 : True
+recovered d                     : 0xc0ffee00badc0de1234567890abcdef1122334455667788990aabbccddeeff00
+attack succeeded                : True
+

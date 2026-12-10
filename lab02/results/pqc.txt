@@ -1,0 +1,19 @@
+=== Part D: post-quantum cost ===
+Scheme              PQ     pk (B)  sig (B)  tx (B)  x ECDSA    tps
+ECDSA (secp256k1)   no         33       72     215     1.0x   7.75
+Schnorr (BIP-340)   no         32       64     206     1.0x   8.09
+ML-DSA-44           yes      1312     2420    3842    17.9x   0.43
+ML-DSA-65           yes      1952     3309    5371    25.0x   0.31
+SLH-DSA-128s        yes        32     7856    7998    37.2x   0.21
+FN-DSA-512          yes       897      666    1673     7.8x   1.00
+
+Quantum exposure of coins (Shor needs the public key):
+  p2pkh_unspent          PROTECTED (for now)    only HASH160(pubkey) is on chain, Shor has nothing to attack
+  p2pk                   EXPOSED                the public key is in the output script itself (many early mining rewards)
+  reused_address         EXPOSED                the public key was revealed when the address was spent from before
+  mempool_transaction    EXPOSED (briefly)      the public key is public until the transaction is mined
+  ethereum_any_active    EXPOSED                ecrecover gives the public key from any signed transaction
+
+Harvest Now, Decrypt Later: everything on chain is permanent, so public keys
+published today can be broken whenever a quantum computer arrives.
+

@@ -1,0 +1,17 @@
+=== Part C: HD wallet ===
+mnemonic                        : abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+seed                            : 5eb00bbddcf069084889a8ab9155568165f5c453ccb85e70811aaed6f6da5fc19a5ac40b389cd370d086206dec8aa6c43daea6690f20ad3d8d48b2d2ce9e38e4
+m/44'/60'/0'/0/0                : 0x9858EfFD232B4033E47d90003D41EC34EcaEda94
+m/44'/60'/0'/0/1                : 0x6Fac4D18c912343BF86fa7049364Dd4E424Ab9C0
+m/44'/60'/0'/0/2                : 0xb6716976A3ebe8D39aCEB04372f22Ff8e6802D7A
+passphrase 'correct horse'      : 0xFf0Bdf99513306994d4aF9949BA7cfA60204D285
+passphrase 'correct horse '     : 0x67dA015b6A80F19822e5d270A7788F72f018a724
+
+--- parent key recovery ---
+published xpub                  : xpub6EF8jXqFeFEW5bwMU7RpQtHkzE4KJxcqJtvkCjJumzW8CPpacXkb92ek4WzLQXjL93HycJwTPUAcuNxCqFPKKU5m5Z2Vq4nCyh5CyPeBFFr
+leaked child key m/.../0/0      : 0x1ab42cc412b618bdea3a599e3c9bae199ebf030895b039e9db1e30dafb12b727
+recovered parent key            : 0xa29ac2cb17e31cdab42a8fe2d83f04f4b69c5e73bc8d3bf6b5dc96ac239b145a
+matches the real parent         : True
+same attack on hardened child   : hardened children are immune to this attack
+xpub-derived address matches    : True
+
