@@ -1,0 +1,58 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/lab03/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/lab03
+configfile: pyproject.toml
+plugins: asyncio-1.5.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 47 items
+
+tests/test_consensus.py::test_state_applies_a_valid_transaction PASSED   [  2%]
+tests/test_consensus.py::test_insufficient_balance_is_rejected PASSED    [  4%]
+tests/test_consensus.py::test_fee_is_deducted_from_the_sender_and_not_credited_to_the_recipient PASSED [  6%]
+tests/test_consensus.py::test_nonce_must_be_sequential PASSED            [  8%]
+tests/test_consensus.py::test_state_transition_is_deterministic PASSED   [ 10%]
+tests/test_consensus.py::test_block_hash_covers_the_transaction_set PASSED [ 12%]
+tests/test_consensus.py::test_unknown_parent_is_rejected PASSED          [ 14%]
+tests/test_consensus.py::test_heaviest_chain_wins_not_the_first_seen PASSED [ 17%]
+tests/test_consensus.py::test_reorg_depth_is_recorded PASSED             [ 19%]
+tests/test_consensus.py::test_replay_state_is_reproducible PASSED        [ 21%]
+tests/test_consensus.py::test_higher_difficulty_means_a_lower_target PASSED [ 23%]
+tests/test_consensus.py::test_mining_produces_a_hash_below_target PASSED [ 25%]
+tests/test_consensus.py::test_tampering_invalidates_the_proof_of_work PASSED [ 27%]
+tests/test_consensus.py::test_chain_rejects_a_block_with_invalid_pow PASSED [ 29%]
+tests/test_consensus.py::test_strided_search_covers_the_space PASSED     [ 31%]
+tests/test_consensus.py::test_retarget_direction[300.0-up] PASSED        [ 34%]
+tests/test_consensus.py::test_retarget_direction[1200.0-down] PASSED     [ 36%]
+tests/test_consensus.py::test_retarget_direction[600.0-same] PASSED      [ 38%]
+tests/test_consensus.py::test_retarget_is_clamped_in_both_directions PASSED [ 40%]
+tests/test_consensus.py::test_retarget_never_falls_below_one PASSED      [ 42%]
+tests/test_consensus.py::test_double_vote_is_detected PASSED             [ 44%]
+tests/test_consensus.py::test_same_target_root_is_not_a_double_vote PASSED [ 46%]
+tests/test_consensus.py::test_different_validators_are_never_slashable_together PASSED [ 48%]
+tests/test_consensus.py::test_surround_vote_is_detected PASSED           [ 51%]
+tests/test_consensus.py::test_nested_but_not_surrounding_is_not_slashable PASSED [ 53%]
+tests/test_consensus.py::test_find_violations_reports_the_rule PASSED    [ 55%]
+tests/test_consensus.py::test_supermajority_threshold_is_two_thirds PASSED [ 57%]
+tests/test_consensus.py::test_justification_requires_more_than_two_thirds PASSED [ 59%]
+tests/test_consensus.py::test_finalisation_needs_two_consecutive_justified_checkpoints PASSED [ 61%]
+tests/test_consensus.py::test_link_from_an_unjustified_source_does_not_justify PASSED [ 63%]
+tests/test_consensus.py::test_lone_equivocator_loses_only_a_small_fraction PASSED [ 65%]
+tests/test_consensus.py::test_correlated_slashing_punishes_coordination_far_harder PASSED [ 68%]
+tests/test_consensus.py::test_a_slashed_validator_stops_counting_towards_quorum PASSED [ 70%]
+tests/test_consensus.py::test_a_validator_is_slashed_only_once PASSED    [ 72%]
+tests/test_consensus.py::test_inactivity_leak_only_starts_after_the_grace_period PASSED [ 74%]
+tests/test_consensus.py::test_inactivity_leak_spares_participants PASSED [ 76%]
+tests/test_consensus.py::test_topology_is_connected PASSED               [ 78%]
+tests/test_consensus.py::test_partition_blocks_delivery_both_ways PASSED [ 80%]
+tests/test_consensus.py::test_transaction_floods_the_network PASSED      [ 82%]
+tests/test_consensus.py::test_duplicate_messages_are_suppressed PASSED   [ 85%]
+tests/test_consensus.py::test_invalid_transaction_is_not_relayed PASSED  [ 87%]
+tests/test_consensus.py::test_partition_causes_divergence_and_healing_restores_consensus PASSED [ 89%]
+tests/test_extra.py::test_retarget_table_values PASSED                   [ 91%]
+tests/test_extra.py::test_parallel_miner_finds_valid_block_and_workers_exit PASSED [ 93%]
+tests/test_extra.py::test_loss_table PASSED                              [ 95%]
+tests/test_extra.py::test_inactivity_leak_recovers_finality PASSED       [ 97%]
+tests/test_extra.py::test_orphaned_transactions_return_to_mempool PASSED [100%]
+
+============================= 47 passed in 13.06s ==============================

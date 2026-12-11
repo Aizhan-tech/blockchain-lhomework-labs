@@ -1,0 +1,21 @@
+--- 12 nodes, seed 3 ---
+phase 1 (connected)    distinct tips=1 heights=[8] converged=True
+PARTITION A=['node0', 'node1', 'node2', 'node3', 'node4', 'node5'] B=['node10', 'node11', 'node6', 'node7', 'node8', 'node9']
+phase 2 (split)        distinct tips=2 heights=[13, 14] converged=False
+HEAL
+just after heal        distinct tips=2 heights=[15, 16] converged=False
+phase 3 (healed)       distinct tips=1 heights=[21] converged=True
+reorganisations observed across all nodes: 14
+transactions returned to mempools after reorgs: 84
+  node0: reorg depths [5]
+  node1: reorg depths [5]
+  node2: reorg depths [1, 5]
+  node3: reorg depths [5]
+  node4: reorg depths [5]
+  node5: reorg depths [5]
+  node6: reorg depths []
+  node7: reorg depths [1, 1]
+  node8: reorg depths [1, 1]
+  node9: reorg depths [1]
+  node10: reorg depths [1]
+  node11: reorg depths [1]

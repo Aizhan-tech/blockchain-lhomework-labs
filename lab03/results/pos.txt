@@ -1,0 +1,24 @@
+=== Part B: Proof of Stake (Casper FFG) ===
+--- Scenario 1: finality ---
+epoch 1: justified Checkpoint(epoch=1, root='root-1')  finalized None
+epoch 2: justified Checkpoint(epoch=2, root='root-2')  finalized Checkpoint(epoch=1, root='root-1')
+epoch 3: justified Checkpoint(epoch=3, root='root-3')  finalized Checkpoint(epoch=2, root='root-2')
+--- Scenario 2: lone equivocator ---
+validator 0: 32.0000 -> 29.5916 ETH, loss 2.4084 ETH
+--- Scenario 3: 20 validators equivocate together ---
+each offender: 32.0000 -> 2.5680 ETH, loss 29.4320 ETH
+--- Scenario 4: surround vote ---
+validator 5 slashed : True, rule : surround_vote
+--- Scenario 5: inactivity leak (24 of 64 validators online) ---
+epoch   1: voting share  37.5%  absent balance 32.000  justified -  finalized -
+epoch   2: voting share  37.5%  absent balance 32.000  justified -  finalized -
+epoch   3: voting share  37.5%  absent balance 32.000  justified -  finalized -
+epoch   4: voting share  37.5%  absent balance 32.000  justified -  finalized -
+epoch   5: voting share  37.9%  absent balance 31.500  justified -  finalized -
+epoch   6: voting share  38.2%  absent balance 31.008  justified -  finalized -
+epoch   7: voting share  38.6%  absent balance 30.523  justified -  finalized -
+epoch   8: voting share  39.0%  absent balance 30.046  justified -  finalized -
+epoch   9: voting share  39.4%  absent balance 29.577  justified -  finalized -
+epoch  10: voting share  39.7%  absent balance 29.115  justified -  finalized -
+epoch  11: voting share  40.1%  absent balance 28.660  justified -  finalized -
+

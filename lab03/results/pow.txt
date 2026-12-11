@@ -1,0 +1,15 @@
+=== Part A: Proof of Work ===
+retarget(1000, 300, 600)   = 2000
+retarget(1000, 1200, 600)  = 500
+retarget(1000, 6, 600)     = 4000 (clamped)
+retarget(1000, 60000, 600) = 250 (clamped)
+
+mining 150 blocks with 1 worker(s), fixed difficulty 1 ...
+height 150, all blocks valid: True
+mean   interval 0.043s
+median interval 0.028s
+stdev           0.046s
+min / max       0.000s / 0.235s
+median / mean = 0.649   (exponential: 0.693)
+stdev  / mean = 1.077   (exponential: 1.000)
+

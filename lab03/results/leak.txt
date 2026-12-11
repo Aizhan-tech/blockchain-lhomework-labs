@@ -1,0 +1,13 @@
+epoch   1: voting share  37.5%  absent balance  32.00 ETH  justified -  finalized -
+epoch   4: voting share  37.5%  absent balance  32.00 ETH  justified -  finalized -
+epoch   5: voting share  37.9%  absent balance  31.50 ETH  justified -  finalized -
+epoch  10: voting share  39.7%  absent balance  29.11 ETH  justified -  finalized -
+epoch  20: voting share  43.6%  absent balance  24.87 ETH  justified -  finalized -
+epoch  30: voting share  47.5%  absent balance  21.25 ETH  justified -  finalized -
+epoch  40: voting share  51.4%  absent balance  18.15 ETH  justified -  finalized -
+epoch  50: voting share  55.3%  absent balance  15.51 ETH  justified -  finalized -
+epoch  60: voting share  59.2%  absent balance  13.25 ETH  justified -  finalized -
+epoch  70: voting share  62.9%  absent balance  11.32 ETH  justified -  finalized -
+epoch  80: voting share  66.5%  absent balance   9.67 ETH  justified -  finalized -
+epoch  82: voting share  67.2%  absent balance   9.37 ETH  justified 82  finalized -
+epoch  83: voting share  67.2%  absent balance   9.37 ETH  justified 83  finalized 82
